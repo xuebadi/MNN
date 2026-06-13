@@ -1,0 +1,40 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+local.properties
+
+# APK / outputs
+*.apk
+*.aab
+outputs/
+app/build/
+
+# NDK CMake build cache
+app/.cxx/
+*.so
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MNN 源码（大型外部依赖，通过脚本自动拉取，不提交）
+app/src/main/cpp/mnn/
+
+# 模型文件（不提交）
+models/
+*.mnn
+*.mnn.weight
+*.mnn.model
+
+# Log / tmp
+*.log
+*.tmp
+
+# 下载的 gradle 发行包（占用空间大）
+gradle-*-bin.zip
+gradle_home/

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 基础主题 -->
+    <style name="Theme.XuebaodiAI" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 主色 -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        <!-- 次要色 -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- 强调色 -->
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+
+        <!-- 背景 -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorOnBackground">@color/on_background_dark</item>
+
+        <!-- Surface -->
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_dark</item>
+        <item name="colorOnSurface">@color/on_surface_dark</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_dark</item>
+
+        <!-- 状态栏 -->
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- 圆角 -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Xuebaodi.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Xuebaodi.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Xuebaodi.Large</item>
+    </style>
+
+    <!-- 圆角样式 -->
+    <style name="ShapeAppearance.Xuebaodi.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Xuebaodi.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Xuebaodi.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- 气泡样式 -->
+    <style name="BubbleUser" parent="">
+        <item name="android:background">@drawable/bg_bubble_user</item>
+        <item name="android:textColor">@color/bubble_user_text</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="BubbleAssistant" parent="">
+        <item name="android:background">@drawable/bg_bubble_assistant</item>
+        <item name="android:textColor">@color/bubble_assistant_text</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- 输入框样式 -->
+    <style name="InputStyle" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">24dp</item>
+        <item name="boxCornerRadiusTopEnd">24dp</item>
+        <item name="boxCornerRadiusBottomStart">24dp</item>
+        <item name="boxCornerRadiusBottomEnd">24dp</item>
+        <item name="boxBackgroundColor">@color/input_background_dark</item>
+    </style>
+
+    <!-- 按钮样式 -->
+    <style name="SendButton" parent="Widget.Material3.Button.IconButton.Filled">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="iconTint">@color/on_primary</item>
+    </style>
+
+    <!-- 模型卡片样式 -->
+    <style name="ModelCardStyle" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <!-- Tab 样式 -->
+    <style name="TabStyle" parent="Widget.Material3.TabLayout">
+        <item name="tabIndicatorColor">@color/primary</item>
+        <item name="tabSelectedTextColor">@color/primary</item>
+        <item name="tabTextColor">@color/on_surface_dark</item>
+        <item name="tabIndicatorFullWidth">false</item>
+    </style>
+
+</resources>

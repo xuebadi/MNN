@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">学霸帝AI</string>
+    <string name="app_slogan">本地多模态AI助手 · 隐私零上传</string>
+
+    <!-- 主页 -->
+    <string name="tab_chat">对话</string>
+    <string name="tab_vision">视觉</string>
+    <string name="tab_models">模型</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- 对话页 -->
+    <string name="hint_input">输入问题，或拍照/选图提问…</string>
+    <string name="btn_send">发送</string>
+    <string name="btn_clear">清空</string>
+    <string name="btn_voice">语音</string>
+    <string name="btn_camera">拍照</string>
+    <string name="btn_gallery">相册</string>
+    <string name="thinking">🤖 思考中…</string>
+    <string name="loading_model">📦 正在加载模型…</string>
+    <string name="model_ready">✅ 模型已就绪</string>
+    <string name="model_loading">⏳ 模型加载中 %d%%</string>
+
+    <!-- 模型管理页 -->
+    <string name="model_title">本地模型</string>
+    <string name="model_desc_qwen3_vl">Qwen3-VL-4B · 多模态视觉语言模型 · 支持图文对话</string>
+    <string name="model_size">约 2.4 GB（INT4量化）</string>
+    <string name="model_status_downloading">下载中</string>
+    <string name="model_status_ready">已就绪</string>
+    <string name="model_status_download">下载</string>
+    <string name="model_status_delete">删除</string>
+    <string name="model_status_loading">加载中</string>
+    <string name="model_market">模型市场</string>
+    <string name="model_local">我的模型</string>
+
+    <!-- 设置页 -->
+    <string name="setting_device_info">设备信息</string>
+    <string name="setting_sme2_status">SME2 加速</string>
+    <string name="setting_sme2_supported">✅ 支持（将自动启用）</string>
+    <string name="setting_sme2_unsupported">⚠️ 不支持（将使用 Neon 回退）</string>
+    <string name="setting_cpu_info">CPU 架构</string>
+    <string name="setting_memory">可用内存</string>
+    <string name="setting推理精度">推理精度</string>
+    <string name="setting_max_tokens">最大输出长度</string>
+    <string name="setting_temperature">随机性 (Temperature)</string>
+    <string name="setting_top_p">Top-P</string>
+    <string name="setting_clear_history">清空对话历史</string>
+    <string name="setting_about">关于</string>
+    <string name="setting_version">版本 1.0.0</string>
+
+    <!-- 精度选项 -->
+    <string name="precision_fp16">FP16（平衡）</string>
+    <string name="precision_int8">INT8（省内存）</string>
+    <string name="precision_int4">INT4（推荐，移动端首选）</string>
+
+    <!-- 对话角色 -->
+    <string name="role_user">我</string>
+    <string name="role_assistant">学霸帝AI</string>
+    <string name="role_system">系统</string>
+
+    <!-- 操作 -->
+    <string name="confirm">确认</string>
+    <string name="cancel">取消</string>
+    <string name="retry">重试</string>
+    <string name="copy">复制</string>
+    <string name="share">分享</string>
+    <string name="regenerate">重新生成</string>
+    <string name="delete">删除</string>
+
+    <!-- 错误 -->
+    <string name="error_no_camera">无法访问相机</string>
+    <string name="error_no_storage">无法访问存储</string>
+    <string name="error_model_load">模型加载失败</string>
+    <string name="error_inference">推理出错，请重试</string>
+    <string name="error_network">网络不可用</string>
+    <string name="error_disk_space">存储空间不足</string>
+
+    <!-- 提示 -->
+    <string name="tip_first_launch">首次使用请在设置中下载模型</string>
+    <string name="tip_sme2_hint">您的设备支持 SME2 指令集，推理将自动加速</string>
+    <string name="tip_offline_mode">当前处于离线模式</string>
+    <string name="tip_battery_saver">建议连接电源使用大模型</string>
+
+    <!-- 通知 -->
+    <string name="notification_download_title">学霸帝AI - 模型下载</string>
+    <string name="notification_download_desc">正在下载 Qwen3-VL-4B…</string>
+    <string name="notification_inference_title">学霸帝AI - AI 推理中</string>
+    <string name="notification_inference_desc">模型正在处理您的请求…</string>
+
+    <!-- 关于 -->
+    <string name="about_engine">推理引擎：MNN 2.9+ (SME2优化)</string>
+    <string name="about_model">模型：Qwen3-VL-4B-Instruct</string>
+    <string name="about_tech">技术：Armv9 SME2 / KleidiAI</string>
+    <string name="about_powered">由 MNN + Qwen3 驱动</string>
+</resources>

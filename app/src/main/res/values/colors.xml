@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌主色 -->
+    <color name="primary">#6750A4</color>
+    <color name="primary_variant">#7F67BE</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- 次要色 -->
+    <color name="secondary">#625B71</color>
+    <color name="secondary_variant">#7A7289</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- 强调色 -->
+    <color name="tertiary">#7D5260</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <!-- 背景色（深色主题） -->
+    <color name="background_dark">#1C1B1F</color>
+    <color name="surface_dark">#2B2930</color>
+    <color name="surface_variant_dark">#49454F</color>
+    <color name="on_background_dark">#E6E1E5</color>
+    <color name="on_surface_dark">#E6E1E5</color>
+
+    <!-- 背景色（浅色主题） -->
+    <color name="background_light">#FFFBFE</color>
+    <color name="surface_light">#FFFBFE</color>
+    <color name="surface_variant_light">#E7E0EC</color>
+    <color name="on_background_light">#1C1B1F</color>
+    <color name="on_surface_light">#1C1B1F</color>
+
+    <!-- 对话气泡色 -->
+    <color name="bubble_user">#6750A4</color>
+    <color name="bubble_user_text">#FFFFFF</color>
+    <color name="bubble_assistant">#2B2930</color>
+    <color name="bubble_assistant_text">#E6E1E5</color>
+
+    <!-- 状态色 -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- 进度条 -->
+    <color name="progress_track">#49454F</color>
+    <color name="progress_indicator">#D0BCFF</color>
+
+    <!-- 输入框 -->
+    <color name="input_background_dark">#49454F</color>
+    <color name="input_background_light">#E7E0EC</color>
+
+    <!-- 分隔线 -->
+    <color name="divider_dark">#49454F</color>
+    <color name="divider_light">#CAC4D0</color>
+
+    <!-- SME2 状态指示 -->
+    <color name="sme2_active">#4CAF50</color>
+    <color name="sme2_inactive">#FF9800</color>
+
+    <!-- 渐变色（品牌） -->
+    <color name="gradient_start">#6750A4</color>
+    <color name="gradient_end">#D0BCFF</color>
+</resources>

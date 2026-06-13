@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 背景圆 -->
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M54,24 C72.78,24 88,39.22 88,58 C88,76.78 72.78,92 54,92 C35.22,92 20,76.78 20,58 C20,39.22 35.22,24 54,24 Z" />
+
+    <!-- AI 芯片/大脑图标 -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M54,32 C64.49,32 73,40.51 73,51 L73,65 C73,75.49 64.49,84 54,84 C43.51,84 35,75.49 35,65 L35,51 C35,40.51 43.51,32 54,32 Z" />
+
+    <!-- 神经网络连接点 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,50 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,50 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,58 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,68 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,68 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0" />
+
+    <!-- 连接线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M51,40 L46.5,50" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M57,40 L61.5,50" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M46.5,50 L54,58" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M61.5,50 L54,58" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,58 L46.5,68" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,58 L61.5,68" />
+</vector>
